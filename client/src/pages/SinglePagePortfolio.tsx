@@ -113,7 +113,7 @@ function TechLogo() {
 }
 
 // ─── Tech Skill Card ───
-function TechSkillCard({ icon: Icon, title, skills }: { icon: any; title: string; skills: { name: string; level: number }[] }) {
+function TechSkillCard({ icon: Icon, title, skills }: { icon: any; title: string; skills: { name: string; level?: number }[] }) {
   return (
     <div className="bg-[#111827] border border-[#1e2a3a] rounded-xl p-5 card-hover">
       <div className="flex items-center gap-3 mb-4">
@@ -126,18 +126,20 @@ function TechSkillCard({ icon: Icon, title, skills }: { icon: any; title: string
         {skills.map((skill) => (
           <div key={skill.name} className="flex items-center justify-between">
             <span className="text-sm text-slate-300">{skill.name}</span>
-            <div className="flex items-center gap-2">
-              <div className="w-16 h-1.5 bg-[#1e2a3a] rounded-full overflow-hidden">
-                <motion.div
-                  className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"
-                  initial={{ width: 0 }}
-                  whileInView={{ width: `${skill.level}%` }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1, ease: "easeOut" }}
-                />
+            {skill.level !== undefined && (
+              <div className="flex items-center gap-2">
+                <div className="w-16 h-1.5 bg-[#1e2a3a] rounded-full overflow-hidden">
+                  <motion.div
+                    className="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"
+                    initial={{ width: 0 }}
+                    whileInView={{ width: `${skill.level}%` }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1, ease: "easeOut" }}
+                  />
+                </div>
+                <span className="text-xs font-mono text-slate-500 w-8 text-right">{skill.level}%</span>
               </div>
-              <span className="text-xs font-mono text-slate-500 w-8 text-right">{skill.level}%</span>
-            </div>
+            )}
           </div>
         ))}
       </div>
@@ -419,6 +421,11 @@ const techSkillCategories = [
       { name: "Unsupervised Learning", level: 82 },
       { name: "Deep Learning", level: 78 },
       { name: "NLP", level: 75 },
+      { name: "Regression" },
+      { name: "Classification" },
+      { name: "Cross-Validation" },
+      { name: "Feature Engineering" },
+      { name: "Model Evaluation" },
     ],
   },
   {
@@ -439,6 +446,7 @@ const techSkillCategories = [
       { name: "PyTorch", level: 70 },
       { name: "Neural Networks", level: 80 },
       { name: "CNN/RNN", level: 75 },
+      { name: "Computer Vision" },
     ],
   },
   {
@@ -459,7 +467,46 @@ const techSkillCategories = [
       { name: "Git", level: 82 },
       { name: "Docker", level: 65 },
       { name: "AWS", level: 60 },
+      { name: "GitHub" },
+      { name: "Kaggle" },
+      { name: "Figma" },
+      { name: "Trello" },
     ],
+  },
+];
+
+const additionalSkillCategories = [
+  {
+    title: "Generative AI",
+    skills: ["LLMs", "RAG (Retrieval-Augmented Generation)", "Prompt Engineering", "Amazon Bedrock", "Guardrails", "Embeddings & Vector Search"],
+  },
+  {
+    title: "Cloud (AWS)",
+    skills: ["Amazon SageMaker", "AWS Lambda", "API Gateway", "Amazon S3", "DynamoDB", "Amazon Cognito", "CloudWatch", "AWS Amplify", "IAM", "Serverless Architecture"],
+  },
+  {
+    title: "MLOps",
+    skills: ["Model Deployment", "Model Monitoring", "Data Drift Detection (PSI)", "REST APIs"],
+  },
+  {
+    title: "Programming Languages",
+    skills: ["Java (OOP, Multithreading)", "C", "Dart", "Flutter"],
+  },
+  {
+    title: "Natural Language Processing",
+    skills: ["Information Extraction", "CV Parsing"],
+  },
+  {
+    title: "Algorithms",
+    skills: ["Minimax", "Alpha-Beta Pruning"],
+  },
+  {
+    title: "Soft Skills",
+    skills: ["Team Leadership", "Project Management", "Technical Presentation"],
+  },
+  {
+    title: "Certifications",
+    skills: ["DEPI – AWS Machine Learning Track (6 months)", "AWS Academy Graduate – Machine Learning Foundations"],
   },
 ];
 
@@ -940,6 +987,26 @@ export default function SinglePagePortfolio() {
             {techSkillCategories.map((cat, i) => (
               <FadeIn key={cat.title} delay={i * 0.08}>
                 <TechSkillCard icon={cat.icon} title={cat.title} skills={cat.skills} />
+              </FadeIn>
+            ))}
+          </div>
+
+          <FadeIn delay={0.2}>
+            <h3 className="font-display text-2xl font-semibold text-white mb-5">More Skills &amp; Credentials</h3>
+          </FadeIn>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+            {additionalSkillCategories.map((category, i) => (
+              <FadeIn key={category.title} delay={i * 0.05}>
+                <div className="bg-[#111827] border border-[#1e2a3a] rounded-xl p-5 card-hover h-full">
+                  <h4 className="font-display font-semibold text-white mb-4">{category.title}</h4>
+                  <div className="flex flex-wrap gap-2">
+                    {category.skills.map((skill) => (
+                      <span key={skill} className="px-2.5 py-1.5 rounded-lg text-xs border border-[#1e2a3a] bg-[#0a0e1a] text-slate-300 break-words">
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </FadeIn>
             ))}
           </div>
