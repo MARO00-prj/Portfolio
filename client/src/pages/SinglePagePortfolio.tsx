@@ -339,8 +339,8 @@ const navItems = [
   { id: "about", label: "About" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
-  { id: "services", label: "Services" },
   { id: "education", label: "Education" },
+  { id: "services", label: "Services" },
   { id: "certificates", label: "Certificates" },
   { id: "achievements", label: "Achievements" },
   { id: "contact", label: "Contact" },
@@ -1076,34 +1076,7 @@ export default function SinglePagePortfolio() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          SECTION 5: SERVICES — after Projects
-      ═══════════════════════════════════════════════════════════ */}
-      <section id="services" className="py-24 lg:py-32 px-6 section-alt">
-        <div className="max-w-5xl mx-auto">
-          <FadeIn>
-            <p className="text-sm font-mono tracking-[0.2em] uppercase text-blue-400/60 mb-3">Services</p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">How I Can Help</h2>
-            <p className="text-slate-400 mb-12 text-lg">Focused AI and data services for turning ideas into dependable digital outcomes.</p>
-          </FadeIn>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {services.map((service, i) => (
-              <FadeIn key={service.title} delay={i * 0.08}>
-                <div className="h-full bg-[#111827] border border-[#1e2a3a] rounded-xl p-6 card-hover">
-                  <div className="w-11 h-11 rounded-xl bg-blue-500/10 flex items-center justify-center mb-5">
-                    <service.icon className="w-5 h-5 text-blue-400" />
-                  </div>
-                  <h3 className="font-display text-lg font-semibold text-white mb-2">{service.title}</h3>
-                  <p className="text-sm leading-relaxed text-slate-400">{service.desc}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════
-          SECTION 6: EDUCATION
+          SECTION 5: EDUCATION
       ═══════════════════════════════════════════════════════════ */}
       <section id="education" className="py-24 lg:py-32 px-6 section-alt">
         <div className="max-w-4xl mx-auto">
@@ -1149,6 +1122,33 @@ export default function SinglePagePortfolio() {
                 </FadeIn>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══════════════════════════════════════════════════════════
+          SECTION 6: SERVICES — after Education
+      ═══════════════════════════════════════════════════════════ */}
+      <section id="services" className="py-24 lg:py-32 px-6 section-alt">
+        <div className="max-w-5xl mx-auto">
+          <FadeIn>
+            <p className="text-sm font-mono tracking-[0.2em] uppercase text-blue-400/60 mb-3">Services</p>
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">How I Can Help</h2>
+            <p className="text-slate-400 mb-12 text-lg">Focused AI and data services for turning ideas into dependable digital outcomes.</p>
+          </FadeIn>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {services.map((service, i) => (
+              <FadeIn key={service.title} delay={i * 0.08}>
+                <div className="h-full bg-[#111827] border border-[#1e2a3a] rounded-xl p-6 card-hover">
+                  <div className="w-11 h-11 rounded-xl bg-blue-500/10 flex items-center justify-center mb-5">
+                    <service.icon className="w-5 h-5 text-blue-400" />
+                  </div>
+                  <h3 className="font-display text-lg font-semibold text-white mb-2">{service.title}</h3>
+                  <p className="text-sm leading-relaxed text-slate-400">{service.desc}</p>
+                </div>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>
