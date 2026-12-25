@@ -381,6 +381,23 @@ const projects = [
     image: "/assets/civicpulse.png",
     isLight: false,
   },
+  {
+    num: "03",
+    title: "Career Copilot",
+    subtitle: "AI Career Assistant · Built on AWS",
+    description: "An AI web app that helps Egypt's tech job seekers know their worth and land the right role. Users upload a CV and a job description and get a match score, an expected salary range in EGP, their skill gaps, and an AI copilot that writes cover letters and prepares them for interviews. Built fully serverless on AWS.",
+    tech: ["AI", "AWS", "Serverless", "Career Tech"],
+    features: [
+      "CV-to-job match score and skill-gap analysis",
+      "Expected monthly salary range in EGP",
+      "AI-written cover letters and interview preparation",
+      "Built fully serverless on AWS",
+    ],
+    website: "https://career-copilot-website.amplify.app/",
+    github: "https://github.com/MARO00-prj/Career_Copilot.git",
+    image: "/career-copilot-preview.png",
+    isLight: false,
+  },
 ];
 
 const techSkillCategories = [
