@@ -337,10 +337,10 @@ function ContactForm() {
 const navItems = [
   { id: "home", label: "Home" },
   { id: "about", label: "About" },
-  { id: "education", label: "Education" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "services", label: "Services" },
+  { id: "education", label: "Education" },
   { id: "certificates", label: "Certificates" },
   { id: "achievements", label: "Achievements" },
   { id: "contact", label: "Contact" },
@@ -349,6 +349,23 @@ const navItems = [
 const projects = [
   {
     num: "01",
+    title: "Career Copilot",
+    subtitle: "AI Career Assistant · Built on AWS",
+    description: "An AI web app that helps Egypt's tech job seekers know their worth and land the right role. Users upload a CV and a job description and get a match score, an expected salary range in EGP, their skill gaps, and an AI copilot that writes cover letters and prepares them for interviews. Built fully serverless on AWS.",
+    tech: ["AI", "AWS", "Serverless", "Career Tech"],
+    features: [
+      "CV-to-job match score and skill-gap analysis",
+      "Expected monthly salary range in EGP",
+      "AI-written cover letters and interview preparation",
+      "Built fully serverless on AWS",
+    ],
+    website: "https://career-copilot-website.amplify.app/",
+    github: "https://github.com/MARO00-prj/Career_Copilot.git",
+    image: "/career-copilot-preview.png",
+    isLight: false,
+  },
+  {
+    num: "02",
     title: "Room Management System",
     subtitle: "AASTMT Portal",
     description: "A comprehensive room booking system built for the Arab Academy for Science, Technology & Maritime Transport. Features real-time availability checking, user management, and an intuitive booking interface.",
@@ -365,7 +382,7 @@ const projects = [
     isLight: true,
   },
   {
-    num: "02",
+    num: "03",
     title: "Issues-Reporting Platform",
     subtitle: "CivicPulse",
     description: "A civic technology platform enabling citizens to report local infrastructure issues, vote on priorities, and track resolution progress in real-time.",
@@ -379,23 +396,6 @@ const projects = [
     website: "https://civic-final-ten.vercel.app/",
     github: "https://github.com/hallamohamad1-design/civic-final.git",
     image: "/assets/civicpulse.png",
-    isLight: false,
-  },
-  {
-    num: "03",
-    title: "Career Copilot",
-    subtitle: "AI Career Assistant · Built on AWS",
-    description: "An AI web app that helps Egypt's tech job seekers know their worth and land the right role. Users upload a CV and a job description and get a match score, an expected salary range in EGP, their skill gaps, and an AI copilot that writes cover letters and prepares them for interviews. Built fully serverless on AWS.",
-    tech: ["AI", "AWS", "Serverless", "Career Tech"],
-    features: [
-      "CV-to-job match score and skill-gap analysis",
-      "Expected monthly salary range in EGP",
-      "AI-written cover letters and interview preparation",
-      "Built fully serverless on AWS",
-    ],
-    website: "https://career-copilot-website.amplify.app/",
-    github: "https://github.com/MARO00-prj/Career_Copilot.git",
-    image: "/career-copilot-preview.png",
     isLight: false,
   },
 ];
@@ -426,48 +426,23 @@ const techSkillCategories = [
     ],
   },
   {
-    icon: BarChart3,
-    title: "Data Analysis",
+    icon: Brain,
+    title: "Natural Language Processing",
     skills: [
-      { name: "Visualization", level: 85 },
-      { name: "Statistics", level: 80 },
-      { name: "EDA", level: 88 },
-      { name: "SQL", level: 72 },
+      { name: "NLP", level: 75 },
+      { name: "Information Extraction", level: 70 },
+      { name: "CV Parsing", level: 70 },
     ],
   },
   {
     icon: Cpu,
-    title: "Deep Learning",
+    title: "Deep Learning & Computer Vision",
     skills: [
       { name: "TensorFlow", level: 78 },
       { name: "PyTorch", level: 70 },
       { name: "Neural Networks", level: 80 },
       { name: "CNN/RNN", level: 75 },
       { name: "Computer Vision", level: 65 },
-    ],
-  },
-  {
-    icon: Globe,
-    title: "Web Development",
-    skills: [
-      { name: "React", level: 80 },
-      { name: "Node.js", level: 75 },
-      { name: "Express", level: 72 },
-      { name: "JavaScript", level: 78 },
-    ],
-  },
-  {
-    icon: Wrench,
-    title: "Tools & Platforms",
-    skills: [
-      { name: "Jupyter", level: 90 },
-      { name: "Git", level: 82 },
-      { name: "Docker", level: 65 },
-      { name: "AWS", level: 60 },
-      { name: "GitHub", level: 85 },
-      { name: "Kaggle", level: 85 },
-      { name: "Figma", level: 85 },
-      { name: "Trello", level: 85 },
     ],
   },
   {
@@ -509,22 +484,37 @@ const techSkillCategories = [
     ],
   },
   {
-    icon: Code,
-    title: "Programming Languages",
+    icon: BarChart3,
+    title: "Data Analysis",
     skills: [
-      { name: "Java (OOP, Multithreading)", level: 75 },
-      { name: "C", level: 75 },
-      { name: "Dart", level: 75 },
-      { name: "Flutter", level: 75 },
+      { name: "Visualization", level: 85 },
+      { name: "Statistics", level: 80 },
+      { name: "EDA", level: 88 },
+      { name: "SQL", level: 72 },
     ],
   },
   {
-    icon: Brain,
-    title: "Natural Language Processing",
+    icon: Globe,
+    title: "Web Development",
     skills: [
-      { name: "NLP", level: 75 },
-      { name: "Information Extraction", level: 70 },
-      { name: "CV Parsing", level: 70 },
+      { name: "React", level: 80 },
+      { name: "Node.js", level: 75 },
+      { name: "Express", level: 72 },
+      { name: "JavaScript", level: 78 },
+    ],
+  },
+  {
+    icon: Wrench,
+    title: "Tools & Platforms",
+    skills: [
+      { name: "Jupyter", level: 90 },
+      { name: "Git", level: 82 },
+      { name: "Docker", level: 65 },
+      { name: "AWS", level: 60 },
+      { name: "GitHub", level: 85 },
+      { name: "Kaggle", level: 85 },
+      { name: "Figma", level: 85 },
+      { name: "Trello", level: 85 },
     ],
   },
   {
@@ -636,7 +626,12 @@ const services = [
   { icon: Zap, title: "Generative AI", desc: "Explore responsible AI-powered experiences using foundation models, prompt workflows, and retrieval-aware applications." },
 ];
 
-const techStack = ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "NumPy", "Pandas", "React", "Node.js", "Express", "MongoDB", "PostgreSQL", "Git", "Jupyter", "Docker", "AWS", "Firebase"];
+const techStackCategories = [
+  { title: "Software Development", technologies: ["Express", "JavaScript", "Node.js", "Python", "React"] },
+  { title: "AI & Data Science", technologies: ["NumPy", "Pandas", "PyTorch", "Scikit-learn", "TensorFlow"] },
+  { title: "Cloud & Databases", technologies: ["AWS", "Firebase", "MongoDB", "PostgreSQL"] },
+  { title: "Developer Tools", technologies: ["Docker", "Git", "Jupyter"] },
+];
 
 // ─── Main Component ───
 export default function SinglePagePortfolio() {
@@ -958,65 +953,14 @@ export default function SinglePagePortfolio() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          SECTION 3: EDUCATION — placed directly after About
-      ═══════════════════════════════════════════════════════════ */}
-      <section id="education" className="py-24 lg:py-32 px-6 section-alt">
-        <div className="max-w-4xl mx-auto">
-          <FadeIn>
-            <p className="text-sm font-mono tracking-[0.2em] uppercase text-blue-400/60 mb-3">Education</p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6">Education</h2>
-            <p className="text-slate-400 mb-16 text-lg">Academic background and focused AI training.</p>
-          </FadeIn>
-
-          <div className="relative">
-            <div className="absolute left-[19px] top-0 bottom-0 w-px bg-[#1e2a3a]" />
-            <div className="space-y-12">
-              {educationItems.map((item, i) => (
-                <FadeIn key={item.title} delay={i * 0.15}>
-                  <div className="relative flex gap-6">
-                    <div className="relative z-10 w-10 h-10 rounded-full bg-[#0a0e1a] border-2 border-[#1e2a3a] flex items-center justify-center shrink-0">
-                      <item.icon className="w-4 h-4 text-blue-400" />
-                    </div>
-                    <div className="bg-[#111827] border border-[#1e2a3a] rounded-lg p-6 flex-1 card-hover">
-                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-5 mb-2">
-                        <div className="flex items-start gap-4 min-w-0">
-                          {item.logoUrl && (
-                            <div className="group/education-logo relative w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-full bg-white flex items-center justify-center p-2 shadow-lg shadow-blue-950/20 overflow-visible">
-                              <div className="absolute -inset-2 rounded-full bg-gradient-to-r from-blue-500/50 to-cyan-400/40 opacity-0 blur-lg transition-opacity duration-300 group-hover/education-logo:opacity-80" />
-                              <img src={item.logoUrl} alt={`${item.title} logo`} className="relative z-10 w-full h-full rounded-full object-contain transition-transform duration-300 ease-out group-hover/education-logo:scale-90" />
-                            </div>
-                          )}
-                          <div className="min-w-0">
-                            <span className="font-mono text-xs tracking-[0.15em] uppercase text-slate-500">{item.subtitle}</span>
-                            <h3 className="font-display text-lg font-semibold text-white mt-1">{item.title}</h3>
-                          </div>
-                        </div>
-                        <span className="font-mono text-sm text-blue-300 whitespace-nowrap">{item.period}</span>
-                      </div>
-                      <p className="text-slate-400 text-sm leading-relaxed mt-3">{item.description}</p>
-                      {item.details && (
-                        <ul className="mt-4 space-y-2 text-sm text-slate-300">
-                          {item.details.map((detail) => <li key={detail} className="flex gap-2"><span className="text-blue-400">•</span><span>{detail}</span></li>)}
-                        </ul>
-                      )}
-                    </div>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════
-          SECTION 4: TECH SKILLS
+          SECTION 3: TECHNICAL EXPERTISE
       ═══════════════════════════════════════════════════════════ */}
       <section id="skills" className="py-24 lg:py-32 px-6 bg-[#0a0e1a]">
         <div className="max-w-5xl mx-auto">
           <FadeIn>
-            <p className="text-sm font-mono tracking-[0.2em] uppercase text-blue-400/60 mb-3">Technical Skills</p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">Tech Expertise</h2>
-            <p className="text-slate-400 mb-12 text-lg">Technologies and tools I work with</p>
+            <p className="text-sm font-mono tracking-[0.2em] uppercase text-blue-400/60 mb-3">Skills &amp; Tools</p>
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">Technical Expertise</h2>
+            <p className="text-slate-400 mb-12 text-lg">AI, machine learning, cloud, software, and data capabilities.</p>
           </FadeIn>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
@@ -1030,11 +974,18 @@ export default function SinglePagePortfolio() {
           {/* Tech Stack Tags */}
           <FadeIn delay={0.3}>
             <h3 className="font-display text-lg font-semibold text-white mb-4">Tech Stack</h3>
-            <div className="flex flex-wrap gap-2">
-              {techStack.map((tech) => (
-                <span key={tech} className="px-3.5 py-1.5 rounded-lg text-sm border border-[#1e2a3a] bg-[#111827] text-slate-300 font-medium hover:border-blue-500/30 hover:text-blue-400 transition-colors">
-                  {tech}
-                </span>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {techStackCategories.map((category) => (
+                <div key={category.title} className="bg-[#111827] border border-[#1e2a3a] rounded-xl p-5">
+                  <h4 className="font-display text-sm font-semibold text-slate-200 mb-3">{category.title}</h4>
+                  <div className="flex flex-wrap gap-2">
+                    {category.technologies.map((tech) => (
+                      <span key={tech} className="px-3 py-1.5 rounded-lg text-sm border border-[#1e2a3a] bg-[#0a0e1a] text-slate-300 font-medium hover:border-blue-500/30 hover:text-blue-400 transition-colors">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </FadeIn>
@@ -1125,7 +1076,7 @@ export default function SinglePagePortfolio() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          SECTION 6: SERVICES — after Projects
+          SECTION 5: SERVICES — after Projects
       ═══════════════════════════════════════════════════════════ */}
       <section id="services" className="py-24 lg:py-32 px-6 section-alt">
         <div className="max-w-5xl mx-auto">
@@ -1147,6 +1098,57 @@ export default function SinglePagePortfolio() {
                 </div>
               </FadeIn>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══════════════════════════════════════════════════════════
+          SECTION 6: EDUCATION
+      ═══════════════════════════════════════════════════════════ */}
+      <section id="education" className="py-24 lg:py-32 px-6 section-alt">
+        <div className="max-w-4xl mx-auto">
+          <FadeIn>
+            <p className="text-sm font-mono tracking-[0.2em] uppercase text-blue-400/60 mb-3">Education</p>
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6">Education</h2>
+            <p className="text-slate-400 mb-16 text-lg">Academic background and focused AI training.</p>
+          </FadeIn>
+
+          <div className="relative">
+            <div className="absolute left-[19px] top-0 bottom-0 w-px bg-[#1e2a3a]" />
+            <div className="space-y-12">
+              {educationItems.map((item, i) => (
+                <FadeIn key={item.title} delay={i * 0.15}>
+                  <div className="relative flex gap-6">
+                    <div className="relative z-10 w-10 h-10 rounded-full bg-[#0a0e1a] border-2 border-[#1e2a3a] flex items-center justify-center shrink-0">
+                      <item.icon className="w-4 h-4 text-blue-400" />
+                    </div>
+                    <div className="bg-[#111827] border border-[#1e2a3a] rounded-lg p-6 flex-1 card-hover">
+                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-5 mb-2">
+                        <div className="flex items-start gap-4 min-w-0">
+                          {item.logoUrl && (
+                            <div className="group/education-logo relative w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-full bg-white flex items-center justify-center p-2 shadow-lg shadow-blue-950/20 overflow-visible">
+                              <div className="absolute -inset-2 rounded-full bg-gradient-to-r from-blue-500/50 to-cyan-400/40 opacity-0 blur-lg transition-opacity duration-300 group-hover/education-logo:opacity-80" />
+                              <img src={item.logoUrl} alt={`${item.title} logo`} className="relative z-10 w-full h-full rounded-full object-contain transition-transform duration-300 ease-out group-hover/education-logo:scale-90" />
+                            </div>
+                          )}
+                          <div className="min-w-0">
+                            <span className="font-mono text-xs tracking-[0.15em] uppercase text-slate-500">{item.subtitle}</span>
+                            <h3 className="font-display text-lg font-semibold text-white mt-1">{item.title}</h3>
+                          </div>
+                        </div>
+                        <span className="font-mono text-sm text-blue-300 whitespace-nowrap">{item.period}</span>
+                      </div>
+                      <p className="text-slate-400 text-sm leading-relaxed mt-3">{item.description}</p>
+                      {item.details && (
+                        <ul className="mt-4 space-y-2 text-sm text-slate-300">
+                          {item.details.map((detail) => <li key={detail} className="flex gap-2"><span className="text-blue-400">•</span><span>{detail}</span></li>)}
+                        </ul>
+                      )}
+                    </div>
+                  </div>
+                </FadeIn>
+              ))}
+            </div>
           </div>
         </div>
       </section>
