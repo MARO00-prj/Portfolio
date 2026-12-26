@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marwan Kamal Hafez</title>
-<meta name="claude:search" content="Personal portfolio website of Marwan Kamal Hafez, an AI, machine learning and deep learning engineer in Egypt. Visitors follow animated architecture lines for each project, explore skills as a neural network, and browse services, education, certificates, achievements and contact options. Dark navy and electric blue, with a live neural network that ends in a round portrait.">
-<meta name="description" content="Marwan Kamal Hafez, AI, machine learning and deep learning engineer in Egypt. Projects, skills, services, certificates and contact.">
+<meta name="claude:search" content="Personal portfolio website of Marwan Kamal Hafez, an AI engineer in Egypt working in machine learning, deep learning, NLP and generative AI. Visitors follow animated architecture lines for each project, explore skills as a neural network, and browse services, education, certificates, achievements and contact options. Dark navy and electric blue, with a live neural network that ends in a round portrait.">
+<meta name="description" content="Marwan Kamal Hafez, AI engineer in Egypt: machine learning, deep learning, NLP and generative AI. Projects, skills, services, certificates and contact.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap">
 <style>
@@ -63,7 +63,7 @@ header nav a{position:relative}header nav a::after{content:"";position:absolute;
   <canvas id="net" aria-hidden="true"></canvas>
   <div>
     <h1><span><b>Marwan</b></span><span><b>Kamal Hafez</b></span></h1>
-    <p id="role">AI &amp; Machine Learning Engineer</p>
+    <p id="role">AI Engineer</p>
     <p class="intro">I build AI products end to end: the model, the backend and the interface people use.</p>
     <div class="row"><a class="btn" href="#work">View my work</a><a class="btn line" href="#contact">Get in touch</a></div>
   </div>
@@ -307,7 +307,7 @@ if(!still){root.classList.add('js');
   all('.about>*,h2,.sub,.case-text,.screen,.case h4,.flow,.brain,.serve article,.degree,#path>li,.cert,.ways>*,form').forEach(e=>{e.classList.add('rv');if(e.matches('.serve article,.cert,.ways>*'))e.style.setProperty('--d',[...e.parentNode.children].indexOf(e)%3*.11+'s');seen.observe(e)})}
 
 // typed role
-const roles=['AI & Machine Learning Engineer','Deep Learning Engineer','Generative AI','From raw data to a working product'];
+const roles=['AI Engineer','Machine Learning Engineer','Deep Learning Engineer','NLP and Generative AI','From raw data to a working product'];
 if(!still){let k=0,n=roles[0].length,back=true;const type=()=>{let t=300;if(on){n+=back?-1:1;$('role').textContent=roles[k].slice(0,n)||'\u200b';t=back?26:58;if(back&&n<=0){back=false;k=(k+1)%roles.length}else if(!back&&n>=roles[k].length){back=true;t=2400}}setTimeout(type,t)};setTimeout(type,2800)}
 
 // architecture lines: a signal passes through every step; pointing at a step lights the path to it
