@@ -1,6 +1,6 @@
 # Marwan Kamal Hafez | Portfolio
 
-Personal portfolio of an AI, machine learning and deep learning engineer based in Egypt.
+Personal portfolio of an AI engineer based in Egypt, working in machine learning, deep learning, NLP and generative AI.
 
 **[View the live site](https://portfolio-iota-bice-nvg9v989rz.vercel.app/)**
 
