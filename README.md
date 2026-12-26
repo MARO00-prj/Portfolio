@@ -50,5 +50,5 @@ Then open `index.html` in a browser.
 ## Contact
 
 - Email: marawankamal382@gmail.com
-- LinkedIn: [Marwan Hafez](https://www.linkedin.com/in/marwan-hafez-55-1710m/)
+- LinkedIn: [Marwan Hafez](https://www.linkedin.com/in/marwan-kamal-hafez)
 - GitHub: [MARO00-prj](https://github.com/MARO00-prj)
